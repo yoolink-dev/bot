@@ -1,0 +1,2 @@
+flask==3.1.*
+line-bot-sdk==3.*
